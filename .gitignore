@@ -6,7 +6,6 @@
 # Security & Environment Variables
 # ------------------------------------------------------------------------------
 # NEVER commit environment files containing private endpoints or secrets
-.env*
 !.env.example
 
 # Private keys, certificates, and credentials
@@ -120,7 +119,6 @@ GeneratedPluginRegistrant.java
 *.iws
 
 # Visual Studio Code
-.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
@@ -136,3 +134,5 @@ GeneratedPluginRegistrant.java
 .svn/
 .swiftpm/
 migrate_working_dir/
+config.bat
+node_modules
